@@ -2,16 +2,16 @@
   "merchant": "Covart, obrt za proizvodnju i usluge",
   "matični_broj_obrta": "98946498",
   "format_version": "NN132_2026",
-  "published_at": "2026-11-17T09:48:45+01:00",
-  "storage_sequence": "000041",
+  "published_at": "2026-11-29T21:11:52+01:00",
+  "storage_sequence": "000042",
   "currency": "EUR",
   "files": {
-    "webshop_csv": "current/98946498_webshop_jarcec-2-10297-igrisce_WEB01_ROBA_000041_20261117_0948.csv",
-    "webshop_xml": "current/98946498_webshop_jarcec-2-10297-igrisce_WEB01_ROBA_000041_20261117_0948.xml",
-    "workshop_csv": "current/98946498_pokretni-poslovni-prostor_jarcec-2-10297-igrisce_PPP01_ROBA_000041_20261117_0948.csv",
-    "workshop_xml": "current/98946498_pokretni-poslovni-prostor_jarcec-2-10297-igrisce_PPP01_ROBA_000041_20261117_0948.xml",
-    "services_csv": "current/98946498_usluzni-objekt_jarcec-2-10297-igrisce_USL01_USLUGE_000041_20261117_0948.csv",
-    "services_xml": "current/98946498_usluzni-objekt_jarcec-2-10297-igrisce_USL01_USLUGE_000041_20261117_0948.xml"
+    "webshop_csv": "current/98946498_webshop_jarcec-2-10297-igrisce_WEB01_ROBA_000042_20261129_2111.csv",
+    "webshop_xml": "current/98946498_webshop_jarcec-2-10297-igrisce_WEB01_ROBA_000042_20261129_2111.xml",
+    "workshop_csv": "current/98946498_pokretni-poslovni-prostor_jarcec-2-10297-igrisce_PPP01_ROBA_000042_20261129_2111.csv",
+    "workshop_xml": "current/98946498_pokretni-poslovni-prostor_jarcec-2-10297-igrisce_PPP01_ROBA_000042_20261129_2111.xml",
+    "services_csv": "current/98946498_usluzni-objekt_jarcec-2-10297-igrisce_USL01_USLUGE_000042_20261129_2111.csv",
+    "services_xml": "current/98946498_usluzni-objekt_jarcec-2-10297-igrisce_USL01_USLUGE_000042_20261129_2111.xml"
   },
   "stable_files": {
     "webshop_csv": "current/98946498_webshop_jarcec-2-10297-igrisce_WEB01_ROBA_AKTUALNI.csv",
@@ -22,8 +22,8 @@
     "services_xml": "current/98946498_usluzni-objekt_jarcec-2-10297-igrisce_USL01_USLUGE_AKTUALNI.xml"
   },
   "counts": {
-    "webshop_products": 111,
-    "workshop_products": 132,
+    "webshop_products": 112,
+    "workshop_products": 133,
     "services_and_delivery": 44
   }
 }

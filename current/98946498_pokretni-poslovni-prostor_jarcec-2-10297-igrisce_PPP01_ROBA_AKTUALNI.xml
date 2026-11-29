@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<cjenik_proizvoda trgovac="Covart, obrt za proizvodnju i usluge" matični_broj_obrta="98946498" adresa="Jarčec 2, 10297 Igrišće" broj_pohrane="000041" datum_vrijeme="2026-11-17T09:48:45+01:00" valuta="EUR" objekt="Pokretni poslovni prostor" oznaka_objekta="PPP01">
+<cjenik_proizvoda trgovac="Covart, obrt za proizvodnju i usluge" matični_broj_obrta="98946498" adresa="Jarčec 2, 10297 Igrišće" broj_pohrane="000042" datum_vrijeme="2026-11-29T21:11:52+01:00" valuta="EUR" objekt="Pokretni poslovni prostor" oznaka_objekta="PPP01">
   <proizvod>
     <naziv>Ručno šivani kožni remen Dravon</naziv>
     <sifra>REM-DRA-40-CRN-XL</sifra>
@@ -1553,6 +1553,20 @@
     <barkod>COV0000129</barkod>
     <ean_barkod />
     <bazna_cijena>50.00</bazna_cijena>
+  </proizvod>
+  <proizvod>
+    <naziv>Ručno šivani kožni novčanik</naziv>
+    <sifra>AUTO-58029615481158</sifra>
+    <marka>Covart</marka>
+    <neto_kolicina />
+    <jedinica_mjere>kom</jedinica_mjere>
+    <maloprodajna_cijena>145.00</maloprodajna_cijena>
+    <poseban_oblik_prodaje>NE</poseban_oblik_prodaje>
+    <naziv_posebnog_oblika_prodaje />
+    <cijena_za_jedinicu_mjere>145.00</cijena_za_jedinicu_mjere>
+    <barkod>COV0000130</barkod>
+    <ean_barkod />
+    <bazna_cijena>145.00</bazna_cijena>
   </proizvod>
   <proizvod>
     <naziv>Kožna pregača - Osnovna</naziv>
