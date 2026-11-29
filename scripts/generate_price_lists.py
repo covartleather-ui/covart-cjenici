@@ -70,6 +70,7 @@ query CovartPriceLists {
     nodes {
       title
       vendor
+      anchor: metafield(namespace: "custom", key: "anchor_price") { value }
       variants(first: 250) {
         nodes {
           sku
@@ -122,6 +123,7 @@ query CovartIdentifierAudit($after: String) {
     pageInfo { hasNextPage endCursor }
     nodes {
       id title status
+      anchor: metafield(namespace: "custom", key: "anchor_price") { value }
       variants(first: 250) {
         pageInfo { hasNextPage }
         nodes {
@@ -170,6 +172,23 @@ def money(value):
     except (json.JSONDecodeError, TypeError):
         pass
     return float(value)
+
+def resolve_anchor(product, variant):
+    """Variant override, otherwise explicitly entered product-wide base price."""
+    raw = field(variant, "anchor", None)
+    if raw is None or raw == "":
+        raw = field(product, "anchor", None)
+    try:
+        value = money(raw)
+        import math
+        if value is not None and math.isfinite(value) and value >= 0:
+            return value
+    except (ValueError, TypeError, OverflowError):
+        pass
+    stop(f"Missing or invalid anchor price for '{product.get('title', '')}', "
+         f"variant {variant.get('id', variant.get('sku', ''))}. "
+         "Set custom.anchor_price on the variant or product in Shopify. "
+         "Historical/reference prices must not be fabricated.")
 
 def dec(value):
     if value is None:
@@ -353,13 +372,7 @@ def ensure_identifiers(state):
             continue
         pending = []
         for variant in product["variants"]["nodes"]:
-            anchor = (variant.get("anchor") or {}).get("value")
-            if not anchor:
-                stop(
-                    f"Missing verified anchor price for '{product['title']}', "
-                    f"variant {variant['id']}. Set custom.anchor_price in Shopify. "
-                    "Historical/reference prices must not be fabricated."
-                )
+            resolve_anchor(product, variant)
             item = {"id": variant["id"]}
             if not (variant.get("sku") or "").strip():
                 # Stable collision-proof fallback, not a merchant-defined product code.
@@ -452,7 +465,7 @@ def main():
             price = float(v["price"])
             compare = float(v["compareAtPrice"]) if v.get("compareAtPrice") is not None else None
             sale = compare is not None and compare > price
-            anchor = money(v.get("anchor", {}).get("value") if v.get("anchor") else None)
+            anchor = resolve_anchor(p, v)
             if not v.get("sku") or not v.get("barcode") or anchor is None:
                 stop(f"Missing SKU/barcode/anchor price for Shopify variant in product: {p['title']}")
             products.append({

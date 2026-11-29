@@ -86,6 +86,21 @@ class IdentifierTests(unittest.TestCase):
         with self.assertRaises(SystemExit):
             self.call_audit(audit(anchor=None))
 
+    def test_product_anchor_used_when_variant_empty(self):
+        source = audit(anchor=None, sku="NOV-1", barcode="COV0000108")
+        product = source["products"]["nodes"][0]
+        product["anchor"] = {"value": '{"amount":"145.00","currency_code":"EUR"}'}
+        self.assertEqual(mod.resolve_anchor(product, product["variants"]["nodes"][0]), 145)
+        _, mutations = self.call_audit(source)
+        self.assertFalse(mutations)
+
+    def test_variant_override_and_invalid_override(self):
+        product = {"title": "Wallet", "anchor": {"value": "145"}}
+        self.assertEqual(mod.resolve_anchor(product, {"anchor": {"value": "160"}}), 160)
+        for raw in ["bad", "NaN", "-1", "Infinity"]:
+            with self.subTest(raw=raw), self.assertRaises(SystemExit):
+                mod.resolve_anchor(product, {"anchor": {"value": raw}})
+
     def test_missing_write_scope_blocks_new_codes(self):
         with self.assertRaises(SystemExit):
             self.call_audit(audit(write=False))
