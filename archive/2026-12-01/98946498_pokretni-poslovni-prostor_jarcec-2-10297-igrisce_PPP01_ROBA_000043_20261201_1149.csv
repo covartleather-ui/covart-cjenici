@@ -2,16 +2,15 @@ naziv;sifra;marka;neto_kolicina;jedinica_mjere;maloprodajna_cijena;poseban_oblik
 Ručno šivani kožni remen Dravon;REM-DRA-40-CRN-XL;Covart;;kom;55.00;NE;;55.00;COV0000055;;55.00
 Ručno šivani kožni remen Dravon 40;REM-DRA-40;Covart;;kom;58.00;NE;;58.00;COV0000061;;58.00
 Ručno šivani kožni remen Xyrian;REM-XYR-40-TSM-XXL;Covart;;kom;75.00;NE;;75.00;COV0000072;;75.00
-Ručno šivan i ručno opšiven kožni remen Xyrian - Limited;REM-XYR-40-OGR-CRN-XXL;Covart;;kom;80.00;DA;Sniženje;80.00;COV0000049;;160.00
 Ručno šivani kožni remen Dravon;REM-DRA-40-S-1;Covart;;kom;50.00;NE;;50.00;COV0000107;;50.00
-Ručno šivani kožni remen Zerath 40;REM-ZER-40;Covart;;kom;33.68;DA;Sniženje;33.68;COV0000078;;50.00
-Ručno šivani kožni remen Zerath 40;REM-ZER-40-V02;Covart;;kom;28.46;DA;Sniženje;28.46;COV0000079;;40.00
-Ručno šivani kožni remen Dravon 40;REM-DRA-40-CRN-S;Covart;;kom;43.60;DA;Sniženje;43.60;COV0000063;;50.00
-Kožni remen Kaelis;REM-KAE-40-SME-UNI;Covart;;kom;22.50;DA;Sniženje;22.50;COV0000013;;30.00
+Ručno šivani kožni remen Zerath 40;REM-ZER-40;Covart;;kom;33.68;NE;;33.68;COV0000078;;50.00
+Ručno šivani kožni remen Zerath 40;REM-ZER-40-V02;Covart;;kom;28.46;NE;;28.46;COV0000079;;40.00
+Ručno šivani kožni remen Dravon 40;REM-DRA-40-CRN-S;Covart;;kom;43.60;NE;;43.60;COV0000063;;50.00
+Kožni remen Kaelis;REM-KAE-40-SME-UNI;Covart;;kom;22.50;NE;;22.50;COV0000013;;30.00
 Ručno šivani kožni remen Dravon 40;REM-DRA-40-TSM;Covart;;kom;58.00;NE;;58.00;COV0000064;;58.00
 Ručno šivani kožni remen Dravon 35-1;REM-DRA-35-SME-XL;Covart;;kom;50.00;NE;;50.00;COV0000057;;50.00
 Ručno šivani kožni remen Dravon 35-1;REM-DRA-35-SME-XXL;Covart;;kom;50.00;NE;;50.00;COV0000058;;50.00
-Ručno šivani kožni remen Zerath 35-1;REM-ZER-35-CRN;Covart;;kom;34.75;DA;Sniženje;34.75;COV0000076;;43.00
+Ručno šivani kožni remen Zerath 35-1;REM-ZER-35-CRN;Covart;;kom;34.75;NE;;34.75;COV0000076;;43.00
 Ručno šivani kožni remen Dravon 40-5;REM-DRA-40-SME-XXL;Covart;;kom;55.00;NE;;55.00;COV0000065;;55.00
 Ručno šivani kožni remen Dravon 40-5;REM-DRA-40-SME-L;Covart;;kom;55.00;NE;;55.00;COV0000066;;55.00
 Ručno šivani držač kartica;KRT-LIN;Covart;;kom;30.00;NE;;30.00;COV0000051;;30.00
@@ -32,8 +31,8 @@ Ručno šivani kožni remen Xyrian;REM-XYR-M-V02;Covart;;kom;85.00;NE;;85.00;COV
 Ručno šivani kožni remen Xyrian 40;REM-XYR-40-M;Covart;;kom;75.00;NE;;75.00;COV0000075;;75.00
 Ručno šivani kožni remen Xyrian 40;REM-XYR-40-L;Covart;;kom;75.00;NE;;75.00;COV0000073;;75.00
 Ručno šivani kožni remen Xyrian 40;REM-XYR-40-M-V02;Covart;;kom;82.00;NE;;82.00;COV0000074;;82.00
-Ručno šivani kožni remeni Xyrian 40;REM-XYR-40-L-V02;Covart;;kom;68.39;DA;Sniženje;68.39;COV0000080;;89.00
-Ručno šivani kožni remeni Xyrian 40;REM-XYR-40-XXL;Covart;;kom;68.39;DA;Sniženje;68.39;COV0000081;;89.00
+Ručno šivani kožni remeni Xyrian 40;REM-XYR-40-L-V02;Covart;;kom;68.39;NE;;68.39;COV0000080;;89.00
+Ručno šivani kožni remeni Xyrian 40;REM-XYR-40-XXL;Covart;;kom;68.39;NE;;68.39;COV0000081;;89.00
 Ručno izrađeni kožni remen Kaelis 34;REM-KAE-34;Covart;;kom;32.00;NE;;32.00;COV0000041;;32.00
 Ručno šivani remen Xyrian 34;REM-XYR-34-3XL;Covart;;kom;60.00;NE;;60.00;COV0000082;;60.00
 Ručno izrađeni kožni remen Dravon 34;REM-DRA-34-3XL;Covart;;kom;53.00;NE;;53.00;COV0000040;;53.00

@@ -1,10 +1,10 @@
 {
-  "last_sequence": 42,
-  "last_date": "2026-11-29",
-  "last_publication": "2026-11-29T21:11:52+01:00",
+  "last_sequence": 43,
+  "last_date": "2026-12-01",
+  "last_publication": "2026-12-01T11:49:39+01:00",
   "counts": {
-    "webshop_products": 112,
-    "workshop_products": 133,
+    "webshop_products": 111,
+    "workshop_products": 132,
     "services_and_delivery": 44
   },
   "last_barcode_number": 130
